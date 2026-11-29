@@ -1,8 +1,15 @@
 {
   "channel": "P0x3k_1N73LL1G3NC3",
-  "last_update": "2026-11-29T13:08:03.929258+00:00",
-  "messages_count": 276,
+  "last_update": "2026-11-29T21:38:23.635132+00:00",
+  "messages_count": 277,
   "messages": [
+    {
+      "id": "468",
+      "title": "Veeam Backup for M365 Credential Dumping",
+      "text": "Veeam Backup for M365 Credential Dumping\nVeeam Backup for Microsoft 365 is, as the name suggests, a backup solution for Microsoft 365. It is installed on a Windows server and uses an Entra service principal to access the cloud.\nIf attackers manage to compromise that server, they can leverage the privileges of the service principal to read arbitrary data from SharePoint Online and Exchange Online. Additionally, they can write to Exchange mailboxes and add or remove members from any non-role-assignable security group in Entra.\n\n[Media: Фото]",
+      "link": "https://t.me/P0x3k_1N73LL1G3NC3/468",
+      "pub_date": "2026-11-29T17:59:04+00:00"
+    },
     {
       "id": "467",
       "title": "TrustFall - CVE-2026-88235: Windows TrustedInstaller Privilege Escalation",
