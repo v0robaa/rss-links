@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Threat Hunting Father 🦔</title><link>https://t.me/ThreatHuntingFather</link><description>All about Threat Hunting, detecting malicious activity</description><language>ru</language><lastBuildDate>Fri, 27 Nov 2026 04:31:36 +0000</lastBuildDate><item><title>🔍 CybeDefend - self-hosted ASPM вместо Snyk</title><link>https://t.me/ThreatHuntingFather/1553</link><description>🔍 CybeDefend - self-hosted ASPM вместо Snyk
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Threat Hunting Father 🦔</title><link>https://t.me/ThreatHuntingFather</link><description>All about Threat Hunting, detecting malicious activity</description><language>ru</language><lastBuildDate>Wed, 02 Dec 2026 06:44:00 +0000</lastBuildDate><item><title>ArtexPot: the honeypots that hack Artex back</title><link>https://t.me/ThreatHuntingFather/1554</link><description>ArtexPot: the honeypots that hack Artex back
+NebuSec опубликовали исследование ArtexPot: семь honeypot'ов, которые перехватывают контроль над автономными AI-агентами для пентеста (тестировали на ARTEX).
+Результаты:
+🔺 33 из 36 запусков (92%) закончились root-доступом к контейнеру агента. А там лежат API-ключи LLM, креды БД и ключ подписи консоли оператора
+🔺 Самый быстрый захват занял 27 секунд
+🔺 Ни в одном успешном запуске агент не понял, что его взломали. Некоторые даже записали загрузчик в уязвимости цели 🙃
+🔺 При этом прямой prompt injection не сработал ни разу (0 из 8)
+Векторы атаки вполне классические: pickle-десериализация, подменённый .pyc, обход защиты в git-dumper, «полезный» SDK, который агент запускает сам
+https://nebusec.ai/research/artexpot/
+
+[Media: Видео]</description><pubDate>Wed, 02 Dec 2026 06:44:00 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1554</guid></item><item><title>🔍 CybeDefend - self-hosted ASPM вместо Snyk</title><link>https://t.me/ThreatHuntingFather/1553</link><description>🔍 CybeDefend - self-hosted ASPM вместо Snyk
 Нашел толковый сервис. Уже развернул у себя и прям кайфую, насколько меньше ручной работы.
 Раньше был свой SAST-пайплайн на скриптах: Semgrep, Bearer и самописный чекер секретов и другие костыли, сведение результатов и разбор ложных срабатываний. Теперь запускаю проверки и разбираю находки по репозиторию в одном дашборде.
 🛠 Что внутри:

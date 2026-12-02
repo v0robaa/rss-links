@@ -1,8 +1,15 @@
 {
   "channel": "ThreatHuntingFather",
-  "last_update": "2026-12-01T08:26:59.571486+00:00",
-  "messages_count": 339,
+  "last_update": "2026-12-02T06:44:00.807614+00:00",
+  "messages_count": 340,
   "messages": [
+    {
+      "id": "1554",
+      "title": "ArtexPot: the honeypots that hack Artex back",
+      "text": "ArtexPot: the honeypots that hack Artex back\nNebuSec опубликовали исследование ArtexPot: семь honeypot'ов, которые перехватывают контроль над автономными AI-агентами для пентеста (тестировали на ARTEX).\nРезультаты:\n🔺 33 из 36 запусков (92%) закончились root-доступом к контейнеру агента. А там лежат API-ключи LLM, креды БД и ключ подписи консоли оператора\n🔺 Самый быстрый захват занял 27 секунд\n🔺 Ни в одном успешном запуске агент не понял, что его взломали. Некоторые даже записали загрузчик в уязвимости цели 🙃\n🔺 При этом прямой prompt injection не сработал ни разу (0 из 8)\nВекторы атаки вполне классические: pickle-десериализация, подменённый .pyc, обход защиты в git-dumper, «полезный» SDK, который агент запускает сам\nhttps://nebusec.ai/research/artexpot/\n\n[Media: Видео]",
+      "link": "https://t.me/ThreatHuntingFather/1554",
+      "pub_date": "2026-12-02T06:44:00.788297+00:00"
+    },
     {
       "id": "1553",
       "title": "🔍 CybeDefend - self-hosted ASPM вместо Snyk",
