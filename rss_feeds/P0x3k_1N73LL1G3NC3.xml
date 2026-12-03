@@ -1,5 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>1N73LL1G3NC3</title><link>https://t.me/P0x3k_1N73LL1G3NC3</link><description>Reborn…</description><language>ru</language><lastBuildDate>Sun, 29 Nov 2026 17:59:04 +0000</lastBuildDate><item><title>Veeam Backup for M365 Credential Dumping</title><link>https://t.me/P0x3k_1N73LL1G3NC3/468</link><description>Veeam Backup for M365 Credential Dumping
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>1N73LL1G3NC3</title><link>https://t.me/P0x3k_1N73LL1G3NC3</link><description>Reborn…</description><language>ru</language><lastBuildDate>Thu, 03 Dec 2026 04:57:43 +0000</lastBuildDate><item><title>Zimbra Vulnerability Tracker</title><link>https://t.me/P0x3k_1N73LL1G3NC3/470</link><description>Zimbra Vulnerability Tracker
+This repository documents vulnerabilities in Zimbra Collaboration Suite reported by Rapid7. It contains the complete technical writeups and PoCs from the April and August 2026 disclosures, including individual findings and attack chains. Entries are updated as CVE assignments, affected-version information and fixes become available.
+Resources:
+• https://www.rapid7.com/blog/post/ve-breaking-zimbra-identity-boundaries-part-1/
+• https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/
+• https://youtu.be/NkM4UT2z0wc
+
+[Media: Фото]</description><pubDate>Thu, 03 Dec 2026 04:57:43 +0000</pubDate><guid isPermaLink="false">telegram_P0x3k_1N73LL1G3NC3_470</guid></item><item><title>Panos Gkatziroulis 🦄 @ipurple · Tool · #windows</title><link>https://t.me/P0x3k_1N73LL1G3NC3/469</link><description>Panos Gkatziroulis 🦄 @ipurple · Tool · #windows
+OutsideIn - an undocumented Windows 11 feature that lets an ordinary process lock other user-mode software out of its memory, including anything running as admin.
+✅ No driver
+✅ No admin rights
+✅ No code signing
+github.com/svespalec/OutsideIn
+Source · 01.12.2026</description><pubDate>Wed, 02 Dec 2026 07:08:51 +0000</pubDate><guid isPermaLink="false">telegram_P0x3k_1N73LL1G3NC3_469</guid></item><item><title>Veeam Backup for M365 Credential Dumping</title><link>https://t.me/P0x3k_1N73LL1G3NC3/468</link><description>Veeam Backup for M365 Credential Dumping
 Veeam Backup for Microsoft 365 is, as the name suggests, a backup solution for Microsoft 365. It is installed on a Windows server and uses an Entra service principal to access the cloud.
 If attackers manage to compromise that server, they can leverage the privileges of the service principal to read arbitrary data from SharePoint Online and Exchange Online. Additionally, they can write to Exchange mailboxes and add or remove members from any non-role-assignable security group in Entra.
 

@@ -1,14 +1,28 @@
 {
   "channel": "ThreatHuntingFather",
-  "last_update": "2026-12-02T06:44:00.807614+00:00",
-  "messages_count": 340,
+  "last_update": "2026-12-03T11:09:49.680277+00:00",
+  "messages_count": 342,
   "messages": [
     {
       "id": "1554",
       "title": "ArtexPot: the honeypots that hack Artex back",
       "text": "ArtexPot: the honeypots that hack Artex back\nNebuSec опубликовали исследование ArtexPot: семь honeypot'ов, которые перехватывают контроль над автономными AI-агентами для пентеста (тестировали на ARTEX).\nРезультаты:\n🔺 33 из 36 запусков (92%) закончились root-доступом к контейнеру агента. А там лежат API-ключи LLM, креды БД и ключ подписи консоли оператора\n🔺 Самый быстрый захват занял 27 секунд\n🔺 Ни в одном успешном запуске агент не понял, что его взломали. Некоторые даже записали загрузчик в уязвимости цели 🙃\n🔺 При этом прямой prompt injection не сработал ни разу (0 из 8)\nВекторы атаки вполне классические: pickle-десериализация, подменённый .pyc, обход защиты в git-dumper, «полезный» SDK, который агент запускает сам\nhttps://nebusec.ai/research/artexpot/\n\n[Media: Видео]",
       "link": "https://t.me/ThreatHuntingFather/1554",
-      "pub_date": "2026-12-02T06:44:00.788297+00:00"
+      "pub_date": "2026-12-03T11:09:49.653215+00:00"
+    },
+    {
+      "id": "1557",
+      "title": "Lenovo - PsExec с доставкой на дом 🎁",
+      "text": "Lenovo - PsExec с доставкой на дом 🎁\nFake or real? 😤\nСлужба Lenovo Vantage 5.1.2610.81 с правами SYSTEM подкладывает PsExec.exe в Program Files. Подпись Microsoft, папка производителя. Белые списки довольны, правила обнаружения в шоке.\nИсправление 5.1.2610.82 прибирает за собой.\nThe disclosure\nThe issue was reported to Lenovo PSIRT on 12 November 2026. The engagement was cordial and quick.\n• 12 Nov: initial report with the path, telemetry, and a question about the Everyone-execute ACL.\n• 18 Nov: Lenovo confirmed the root cause, PsExec used for internal testing and “mistakenly included” in 5.1.2610.78 and .81.\n• 20 Nov: hotfix 5.1.2610.82 began rollout. Telemetry confirmed that once .82 landed it removed the PsExec.exe copy left behind in the 5.1.2610.81 folder, so the fix cleans up after itself once it reaches a device.\n• 24 Nov: Lenovo closed the case without publishing an advisory, on the basis that the presence of the binary alone does not constitute a security vulnerability.\nИсточник: https://phosphor.blog/posts/updater-attack-surface-nobody-audits-psexec",
+      "link": "https://t.me/ThreatHuntingFather/1557",
+      "pub_date": "2026-12-02T20:06:56+00:00"
+    },
+    {
+      "id": "1555",
+      "title": "Threat actors use AI-assisted framework to target Linux systems",
+      "text": "Threat actors use AI-assisted framework to target Linux systems\nMicrosoft разобрала взлом интернет-провайдера. Оператор зашёл через кастомное PHP-приложение на Linux-сервере, достал из конфигов креды к базе данных и примерно через 7 минут уже выгружал данные абонентов: телефоны, адреса, идентификаторы оборудования. Затем он примерно за 13 минут поставил PHP-шеллы на три соседних сервера и закрепился через cron, SSH-ключи и beacon-скрипты. Когда прямой выход наружу не сработал, он за считаные минуты сделал внутренним релеем соседний сервер, у которого связь работала. Инфраструктуру атаки Microsoft связала с CyberStrikeAI\nИтого бесплатный пентест со стороны атакующего:😂\nPHP-приложение → шелл из рантайма → discovery + креды из конфигов → SQL к абонентской БД → PHP-шеллы на соседние серверы → cron / authorized_keys / beacon → C2 через внутренний релей → exfil в HTTP-ответах\nНу т.е ИИ работает быстро и шумит, как минимум ловите:\n• Exec: рантайм приложения запускает шеллы с размеченными, пайп- и часто закодированными батчами (echo === / ### / —).\n• .env, wp-config.php, authorized_keys, id_rsa, .netrc + cat/grep/find/head/tar из контекста приложения\n• curl -data-binary @ → ntfy.sh\n• ntlmrelayx, printerbug, petitpotam, certipy, - adcs на Linux\n🔗https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/\n\n[Media: Фото]",
+      "link": "https://t.me/ThreatHuntingFather/1555",
+      "pub_date": "2026-12-02T09:43:07+00:00"
     },
     {
       "id": "1553",

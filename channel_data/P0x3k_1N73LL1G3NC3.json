@@ -1,8 +1,22 @@
 {
   "channel": "P0x3k_1N73LL1G3NC3",
-  "last_update": "2026-12-02T06:43:53.938361+00:00",
-  "messages_count": 277,
+  "last_update": "2026-12-03T11:09:42.688299+00:00",
+  "messages_count": 279,
   "messages": [
+    {
+      "id": "470",
+      "title": "Zimbra Vulnerability Tracker",
+      "text": "Zimbra Vulnerability Tracker\nThis repository documents vulnerabilities in Zimbra Collaboration Suite reported by Rapid7. It contains the complete technical writeups and PoCs from the April and August 2026 disclosures, including individual findings and attack chains. Entries are updated as CVE assignments, affected-version information and fixes become available.\nResources:\n• https://www.rapid7.com/blog/post/ve-breaking-zimbra-identity-boundaries-part-1/\n• https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/\n• https://youtu.be/NkM4UT2z0wc\n\n[Media: Фото]",
+      "link": "https://t.me/P0x3k_1N73LL1G3NC3/470",
+      "pub_date": "2026-12-03T04:57:43+00:00"
+    },
+    {
+      "id": "469",
+      "title": "Panos Gkatziroulis 🦄 @ipurple · Tool · #windows",
+      "text": "Panos Gkatziroulis 🦄 @ipurple · Tool · #windows\nOutsideIn - an undocumented Windows 11 feature that lets an ordinary process lock other user-mode software out of its memory, including anything running as admin.\n✅ No driver\n✅ No admin rights\n✅ No code signing\ngithub.com/svespalec/OutsideIn\nSource · 01.12.2026",
+      "link": "https://t.me/P0x3k_1N73LL1G3NC3/469",
+      "pub_date": "2026-12-02T07:08:51+00:00"
+    },
     {
       "id": "468",
       "title": "Veeam Backup for M365 Credential Dumping",
