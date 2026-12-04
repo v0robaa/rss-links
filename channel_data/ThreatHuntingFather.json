@@ -1,14 +1,21 @@
 {
   "channel": "ThreatHuntingFather",
-  "last_update": "2026-12-03T11:09:49.680277+00:00",
-  "messages_count": 342,
+  "last_update": "2026-12-04T08:29:42.991903+00:00",
+  "messages_count": 343,
   "messages": [
     {
       "id": "1554",
       "title": "ArtexPot: the honeypots that hack Artex back",
       "text": "ArtexPot: the honeypots that hack Artex back\nNebuSec опубликовали исследование ArtexPot: семь honeypot'ов, которые перехватывают контроль над автономными AI-агентами для пентеста (тестировали на ARTEX).\nРезультаты:\n🔺 33 из 36 запусков (92%) закончились root-доступом к контейнеру агента. А там лежат API-ключи LLM, креды БД и ключ подписи консоли оператора\n🔺 Самый быстрый захват занял 27 секунд\n🔺 Ни в одном успешном запуске агент не понял, что его взломали. Некоторые даже записали загрузчик в уязвимости цели 🙃\n🔺 При этом прямой prompt injection не сработал ни разу (0 из 8)\nВекторы атаки вполне классические: pickle-десериализация, подменённый .pyc, обход защиты в git-dumper, «полезный» SDK, который агент запускает сам\nhttps://nebusec.ai/research/artexpot/\n\n[Media: Видео]",
       "link": "https://t.me/ThreatHuntingFather/1554",
-      "pub_date": "2026-12-03T11:09:49.653215+00:00"
+      "pub_date": "2026-12-04T08:29:42.963425+00:00"
+    },
+    {
+      "id": "1558",
+      "title": "🧠 LLM vs Malware: тестирование моделей на задачах реверс-инжиниринга",
+      "text": "🧠 LLM vs Malware: тестирование моделей на задачах реверс-инжиниринга\nМой знакомый из Order Of Six Angles проводит довольно интересное исследование эффективности различных LLM на задачах анализа вредоносного ПО. Вместо привычных синтетических бенчмарков - анализ вредоносного образца с использованием IDA Pro, IDASQL и собственного RE-harness на базе OpenCode.\n📊 Топ-5 моделей по результатам тестирования (32 критерия):\n🥇 Claude Sonnet 5 - 29.5/32\n🥈 Qwen 3.8 27B NVFP4 - 29/32\n🥉 Ornith 1.5 35B A3B NVFP4 - 25/32\n4. Qwen 3.6 27B MTP GGUF - 18/32\n5. Qwen 3.6 35B A3B NVFP4 - 15.5/32\nОсобенно интересен результат локальной Qwen 3.8 27B, которая в рамках данного теста уступила облачной Claude Sonnet 5 всего 0.5 балла!\nЛично мне такие исследования гораздо интереснее маркетинговых бенчмарков от разработчиков LLM, поскольку позволяют оценить применимость моделей на реальных задачах специалистов ИБ.\nВ открытом доступе опубликованы чеклисты, отчеты каждой модели и инструментарий для самостоятельного тестирования.\n🔬 Результаты исследования:\nhttps://www.orderofsixangles.com/hard-sample/index.html\n🛠 Malware Analysis Harness:\nhttps://github.com/thatskriptkid/re-harness\n📢 Канал автора:\nhttps://t.me/orderofsixangles/3128\nРекомендую коллегам из DFIR, Reverse Engineering и Malware Analysis последить за развитием исследования.\n#AI #LLM #ReverseEngineering #MalwareAnalysis #DFIR\n\n[Media: Фото]",
+      "link": "https://t.me/ThreatHuntingFather/1558",
+      "pub_date": "2026-12-04T08:11:32+00:00"
     },
     {
       "id": "1557",

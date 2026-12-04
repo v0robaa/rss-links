@@ -1,5 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Threat Hunting Father 🦔</title><link>https://t.me/ThreatHuntingFather</link><description>All about Threat Hunting, detecting malicious activity</description><language>ru</language><lastBuildDate>Thu, 03 Dec 2026 11:09:49 +0000</lastBuildDate><item><title>Lenovo - PsExec с доставкой на дом 🎁</title><link>https://t.me/ThreatHuntingFather/1557</link><description>Lenovo - PsExec с доставкой на дом 🎁
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Threat Hunting Father 🦔</title><link>https://t.me/ThreatHuntingFather</link><description>All about Threat Hunting, detecting malicious activity</description><language>ru</language><lastBuildDate>Fri, 04 Dec 2026 08:29:42 +0000</lastBuildDate><item><title>🧠 LLM vs Malware: тестирование моделей на задачах реверс-инжиниринга</title><link>https://t.me/ThreatHuntingFather/1558</link><description>🧠 LLM vs Malware: тестирование моделей на задачах реверс-инжиниринга
+Мой знакомый из Order Of Six Angles проводит довольно интересное исследование эффективности различных LLM на задачах анализа вредоносного ПО. Вместо привычных синтетических бенчмарков - анализ вредоносного образца с использованием IDA Pro, IDASQL и собственного RE-harness на базе OpenCode.
+📊 Топ-5 моделей по результатам тестирования (32 критерия):
+🥇 Claude Sonnet 5 - 29.5/32
+🥈 Qwen 3.8 27B NVFP4 - 29/32
+🥉 Ornith 1.5 35B A3B NVFP4 - 25/32
+4. Qwen 3.6 27B MTP GGUF - 18/32
+5. Qwen 3.6 35B A3B NVFP4 - 15.5/32
+Особенно интересен результат локальной Qwen 3.8 27B, которая в рамках данного теста уступила облачной Claude Sonnet 5 всего 0.5 балла!
+Лично мне такие исследования гораздо интереснее маркетинговых бенчмарков от разработчиков LLM, поскольку позволяют оценить применимость моделей на реальных задачах специалистов ИБ.
+В открытом доступе опубликованы чеклисты, отчеты каждой модели и инструментарий для самостоятельного тестирования.
+🔬 Результаты исследования:
+https://www.orderofsixangles.com/hard-sample/index.html
+🛠 Malware Analysis Harness:
+https://github.com/thatskriptkid/re-harness
+📢 Канал автора:
+https://t.me/orderofsixangles/3128
+Рекомендую коллегам из DFIR, Reverse Engineering и Malware Analysis последить за развитием исследования.
+#AI #LLM #ReverseEngineering #MalwareAnalysis #DFIR
+
+[Media: Фото]</description><pubDate>Fri, 04 Dec 2026 08:11:32 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1558</guid></item><item><title>Lenovo - PsExec с доставкой на дом 🎁</title><link>https://t.me/ThreatHuntingFather/1557</link><description>Lenovo - PsExec с доставкой на дом 🎁
 Fake or real? 😤
 Служба Lenovo Vantage 5.1.2610.81 с правами SYSTEM подкладывает PsExec.exe в Program Files. Подпись Microsoft, папка производителя. Белые списки довольны, правила обнаружения в шоке.
 Исправление 5.1.2610.82 прибирает за собой.
@@ -30,7 +50,7 @@ NebuSec опубликовали исследование ArtexPot: семь hon
 Векторы атаки вполне классические: pickle-десериализация, подменённый .pyc, обход защиты в git-dumper, «полезный» SDK, который агент запускает сам
 https://nebusec.ai/research/artexpot/
 
-[Media: Видео]</description><pubDate>Thu, 03 Dec 2026 11:09:49 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1554</guid></item><item><title>🔍 CybeDefend - self-hosted ASPM вместо Snyk</title><link>https://t.me/ThreatHuntingFather/1553</link><description>🔍 CybeDefend - self-hosted ASPM вместо Snyk
+[Media: Видео]</description><pubDate>Fri, 04 Dec 2026 08:29:42 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1554</guid></item><item><title>🔍 CybeDefend - self-hosted ASPM вместо Snyk</title><link>https://t.me/ThreatHuntingFather/1553</link><description>🔍 CybeDefend - self-hosted ASPM вместо Snyk
 Нашел толковый сервис. Уже развернул у себя и прям кайфую, насколько меньше ручной работы.
 Раньше был свой SAST-пайплайн на скриптах: Semgrep, Bearer и самописный чекер секретов и другие костыли, сведение результатов и разбор ложных срабатываний. Теперь запускаю проверки и разбираю находки по репозиторию в одном дашборде.
 🛠 Что внутри:

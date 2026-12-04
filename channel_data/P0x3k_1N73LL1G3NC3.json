@@ -1,8 +1,15 @@
 {
   "channel": "P0x3k_1N73LL1G3NC3",
-  "last_update": "2026-12-03T11:09:42.688299+00:00",
-  "messages_count": 279,
+  "last_update": "2026-12-04T08:29:35.658258+00:00",
+  "messages_count": 280,
   "messages": [
+    {
+      "id": "471",
+      "title": "0xCr0ssCrush",
+      "text": "0xCr0ssCrush\nA Windows BYOVD research project covering the DCRCVDrv.sys and Alinubx.sys drivers. Both drivers were documented by eSentire’s Threat Response Unit in August 2026 as components of the Cruciferra malware-as-a-service loader, which terminates AV/EDR processes before payload delivery. These are not hypothetical primitives - they are abused in the wild, they are signed, and neither file was present in Microsoft’s enforced vulnerable-driver blocklist at the time of this research.\n\n[Media: Видео]",
+      "link": "https://t.me/P0x3k_1N73LL1G3NC3/471",
+      "pub_date": "2026-12-03T15:10:14+00:00"
+    },
     {
       "id": "470",
       "title": "Zimbra Vulnerability Tracker",
