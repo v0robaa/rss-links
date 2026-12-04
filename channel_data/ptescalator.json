@@ -1,8 +1,15 @@
 {
   "channel": "ptescalator",
-  "last_update": "2026-12-04T08:29:55.035888+00:00",
-  "messages_count": 190,
+  "last_update": "2026-12-04T17:50:31.972656+00:00",
+  "messages_count": 191,
   "messages": [
+    {
+      "id": "813",
+      "title": "Message 813",
+      "text": "",
+      "link": "https://t.me/ptescalator/813",
+      "pub_date": "2026-12-04T10:25:45+00:00"
+    },
     {
       "id": "812",
       "title": "Три правила — одна угроза ⚠️",
