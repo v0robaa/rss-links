@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Threat Hunting Father 🦔</title><link>https://t.me/ThreatHuntingFather</link><description>All about Threat Hunting, detecting malicious activity</description><language>ru</language><lastBuildDate>Sat, 05 Dec 2026 00:47:26 +0000</lastBuildDate><item><title>🧠 LLM vs Malware: тестирование моделей на задачах реверс-инжиниринга</title><link>https://t.me/ThreatHuntingFather/1558</link><description>🧠 LLM vs Malware: тестирование моделей на задачах реверс-инжиниринга
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Threat Hunting Father 🦔</title><link>https://t.me/ThreatHuntingFather</link><description>All about Threat Hunting, detecting malicious activity</description><language>ru</language><lastBuildDate>Sat, 05 Dec 2026 13:09:04 +0000</lastBuildDate><item><title>MagicSword собрал в OpenAttacks.ai 319 задокументированных атак на ИИ-системы и с их участием: только реальные случаи с источниками, без гипотетических сценариев. Атаки можно отфильтровать по...</title><link>https://t.me/ThreatHuntingFather/1559</link><description>MagicSword собрал в OpenAttacks.ai 319 задокументированных атак на ИИ-системы и с их участием: только реальные случаи с источниками, без гипотетических сценариев. Атаки можно отфильтровать по паттернам, средам и фреймворкам, найти угрозы для своего стека или выгрузить базу через JSON API, CSV и RSS.
+https://openattacks.ai/
+
+[Media: Фото]</description><pubDate>Sat, 05 Dec 2026 10:23:48 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1559</guid></item><item><title>🧠 LLM vs Malware: тестирование моделей на задачах реверс-инжиниринга</title><link>https://t.me/ThreatHuntingFather/1558</link><description>🧠 LLM vs Malware: тестирование моделей на задачах реверс-инжиниринга
 Мой знакомый из Order Of Six Angles проводит довольно интересное исследование эффективности различных LLM на задачах анализа вредоносного ПО. Вместо привычных синтетических бенчмарков - анализ вредоносного образца с использованием IDA Pro, IDASQL и собственного RE-harness на базе OpenCode.
 📊 Топ-5 моделей по результатам тестирования (32 критерия):
 🥇 Claude Sonnet 5 - 29.5/32
@@ -50,7 +53,7 @@ NebuSec опубликовали исследование ArtexPot: семь hon
 Векторы атаки вполне классические: pickle-десериализация, подменённый .pyc, обход защиты в git-dumper, «полезный» SDK, который агент запускает сам
 https://nebusec.ai/research/artexpot/
 
-[Media: Видео]</description><pubDate>Sat, 05 Dec 2026 00:47:26 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1554</guid></item><item><title>🔍 CybeDefend - self-hosted ASPM вместо Snyk</title><link>https://t.me/ThreatHuntingFather/1553</link><description>🔍 CybeDefend - self-hosted ASPM вместо Snyk
+[Media: Видео]</description><pubDate>Sat, 05 Dec 2026 13:09:04 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1554</guid></item><item><title>🔍 CybeDefend - self-hosted ASPM вместо Snyk</title><link>https://t.me/ThreatHuntingFather/1553</link><description>🔍 CybeDefend - self-hosted ASPM вместо Snyk
 Нашел толковый сервис. Уже развернул у себя и прям кайфую, насколько меньше ручной работы.
 Раньше был свой SAST-пайплайн на скриптах: Semgrep, Bearer и самописный чекер секретов и другие костыли, сведение результатов и разбор ложных срабатываний. Теперь запускаю проверки и разбираю находки по репозиторию в одном дашборде.
 🛠 Что внутри:
