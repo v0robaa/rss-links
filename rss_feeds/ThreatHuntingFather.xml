@@ -1,5 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Threat Hunting Father 🦔</title><link>https://t.me/ThreatHuntingFather</link><description>All about Threat Hunting, detecting malicious activity</description><language>ru</language><lastBuildDate>Sat, 05 Dec 2026 21:49:28 +0000</lastBuildDate><item><title>MagicSword собрал в OpenAttacks.ai 319 задокументированных атак на ИИ-системы и с их участием: только реальные случаи с источниками, без гипотетических сценариев. Атаки можно отфильтровать по...</title><link>https://t.me/ThreatHuntingFather/1559</link><description>MagicSword собрал в OpenAttacks.ai 319 задокументированных атак на ИИ-системы и с их участием: только реальные случаи с источниками, без гипотетических сценариев. Атаки можно отфильтровать по паттернам, средам и фреймворкам, найти угрозы для своего стека или выгрузить базу через JSON API, CSV и RSS.
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Threat Hunting Father 🦔</title><link>https://t.me/ThreatHuntingFather</link><description>All about Threat Hunting, detecting malicious activity</description><language>ru</language><lastBuildDate>Sun, 06 Dec 2026 09:11:00 +0000</lastBuildDate><item><title>🔐 VantaCore: шифровальщик для России и Беларуси бьёт и по Казахстану</title><link>https://t.me/ThreatHuntingFather/1560</link><description>🔐 VantaCore: шифровальщик для России и Беларуси бьёт и по Казахстану
+Kaspersky опубликовал разбор вымогательской группы VantaCore, которую отслеживает с июня 2026 года. Основные цели — организации в России и Беларуси, но среди пострадавших есть и филиалы этих компаний в Казахстане.
+Кто это
+По оценке Kaspersky, это ребрендинг группы Thor, о которой в прошлом году писали Positive Technologies. Thor работала только публичными инструментами и шифровала с помощью LockBit и Babuk. VantaCore обзавелась своим арсеналом:
+• шифровальщики для Windows и ESXi;
+• бэкдор VantaCoreRAT со своим загрузчиком;
+• VantaCoreLoader для распространения по сети;
+• SnowKiller — убийца AV/EDR через BYOVD (переименованный драйвер GPU-Z iqvw64o.sys). Из легитимного — PsExec, Tactical RMM и MeshAgent.
+Как заходят
+• CVE-2026-16232 — обход аутентификации в Check Point Security Management, выставленном в интернет.
+• Exchange: со средней уверенностью ProxyLogon (CVE-2021-26855 — уязвимость пятилетней давности), затем веб-шелл fd.aspx.
+• Дальше certutil или Invoke-WebRequest тянут агенты Tactical RMM с 188.214.144[.]147:88. RMM сам ставит MeshAgent — терминал, удалённый рабочий стол и файловый менеджер.
+Почему это касается Центральной Азии
+1️⃣ Филиал — это мягкий вход. Казахстанские и другие центральноазиатские «дочки» российских и белорусских компаний часто сидят в общем домене, на общих VPN и с доверительными отношениями с головным офисом. Шифровальщик, запущенный из головной сети, до филиала доходит сам. Бывает и наоборот: филиал с забытым периметром становится точкой входа.
+2️⃣ Периметр типичный для региона. Check Point и on-prem Exchange широко распространены в госсекторе и крупном бизнесе ЦА, а непропатченный Exchange 2021 года здесь до сих пор не редкость.
+3️⃣ ESXi-шифровальщик — прямой удар по виртуализации, где у многих в регионе собрана вся инфраструктура. Бэкапы рядом, в той же сети, тоже под ударом.
+4️⃣ RMM как «легитимный» C2. Tactical RMM и MeshAgent часто проходят мимо антивируса как администраторские утилиты.
+Инфраструктура
+Все известные C2 — у четырёх молдавских провайдеров: MivoCloud, Moldtelecom, Inovare-Prim и AlexHost.
+194.180.191[.]70, 194.180.191[.]17, 188.214.144[.]147, 82.25.203[.]173, 94.158.245[.]25 (edgecenter-cdn[.]net, поддомены mesh/rmm/api), 80.96.59[.]64 (ycloud-cdn[.]com). Домены маскируются под CDN и облачных провайдеров.</description><pubDate>Sun, 06 Dec 2026 09:11:00 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1560</guid></item><item><title>MagicSword собрал в OpenAttacks.ai 319 задокументированных атак на ИИ-системы и с их участием: только реальные случаи с источниками, без гипотетических сценариев. Атаки можно отфильтровать по...</title><link>https://t.me/ThreatHuntingFather/1559</link><description>MagicSword собрал в OpenAttacks.ai 319 задокументированных атак на ИИ-системы и с их участием: только реальные случаи с источниками, без гипотетических сценариев. Атаки можно отфильтровать по паттернам, средам и фреймворкам, найти угрозы для своего стека или выгрузить базу через JSON API, CSV и RSS.
 https://openattacks.ai/
 
 [Media: Фото]</description><pubDate>Sat, 05 Dec 2026 10:23:48 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1559</guid></item><item><title>🧠 LLM vs Malware: тестирование моделей на задачах реверс-инжиниринга</title><link>https://t.me/ThreatHuntingFather/1558</link><description>🧠 LLM vs Malware: тестирование моделей на задачах реверс-инжиниринга
