@@ -1,5 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Threat Hunting Father 🦔</title><link>https://t.me/ThreatHuntingFather</link><description>All about Threat Hunting, detecting malicious activity</description><language>ru</language><lastBuildDate>Sun, 06 Dec 2026 09:11:00 +0000</lastBuildDate><item><title>🔐 VantaCore: шифровальщик для России и Беларуси бьёт и по Казахстану</title><link>https://t.me/ThreatHuntingFather/1560</link><description>🔐 VantaCore: шифровальщик для России и Беларуси бьёт и по Казахстану
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Threat Hunting Father 🦔</title><link>https://t.me/ThreatHuntingFather</link><description>All about Threat Hunting, detecting malicious activity</description><language>ru</language><lastBuildDate>Tue, 08 Dec 2026 21:16:19 +0000</lastBuildDate><item><title>🤖⚔️ Один промпт → Global Admin за 4 часа</title><link>https://t.me/ThreatHuntingFather/1563</link><description>🤖⚔️ Один промпт → Global Admin за 4 часа
+Renzon Cruz, техдиректор по Incident Response в Unit 42, построил вымышленный финтех Mizan Chain в Azure: 15 VM, AD с синком в Entra ID, Kubernetes, портал за WAF. Потом он запустил на него автономного ИИ-агента ARTEX без кредов, с одним промптом.
+⏱ 30 сек - база клиентов уже у агента
+⏱ 1ч 47м - сертификат, привязанный к Domain Admin
+⏱ 4ч 14м - Global Administrator в Entra ID
+🛡 Больше 2 700 алертов, первый пришёл через ~3,5 мин, когда данные уже ушли. Не заблокировано ничего.
+💡 Пять критов из шести дали засвеченные креды и слишком широкие права.
+📦 Автор выложил 400+ ГБ телеметрии: логи Azure и ELK, дампы памяти, образы дисков, pcap. Публичных данных об агентных атаках почти нет, и этот датасет даёт защитникам реальный кейс, чтобы тестировать свои детекты.
+🎬 На видео весь прогон.
+🔗 https://agenticir.si/research/artex-vs-mizan-chain
+#DFIR #AgenticAI #ThreatHunting
+
+[Media: Видео]</description><pubDate>Tue, 08 Dec 2026 21:16:19 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1563</guid></item><item><title>Прикольный абуз Zabbix со стороны APT👀</title><link>https://t.me/ThreatHuntingFather/1562</link><description>Прикольный абуз Zabbix со стороны APT👀
+И целых 268 дней до детекта
+https://t.me/ptescalator/814
+
+[Media: Видео]</description><pubDate>Tue, 08 Dec 2026 09:13:02 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1562</guid></item><item><title>Qwen3.8-flash-next - 3 место 🍊</title><link>https://t.me/ThreatHuntingFather/1561</link><description>Qwen3.8-flash-next - 3 место 🍊
+180 миллиардов параметров. Квант Qwen3.8-FN-NVFP4-DQ6_K. режим peer, KV int8, контекст 262 144
+Немного уступил Qwen4-35b. Запустил через basalt. Скорость 50-80 тпс, в зависимости от экспертов (некоторые на ддр4). В работе на моих картах движок оставляет около 20 ГиБ на видеокартах и около 43 ГиБ экспертов в оперативке.
+Конфиг
+Финальный отчет
+Чеклист
+Лог рассуждений
+
+[Media: Фото]</description><pubDate>Tue, 08 Dec 2026 09:00:15 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1561</guid></item><item><title>🔐 VantaCore: шифровальщик для России и Беларуси бьёт и по Казахстану</title><link>https://t.me/ThreatHuntingFather/1560</link><description>🔐 VantaCore: шифровальщик для России и Беларуси бьёт и по Казахстану
 Kaspersky опубликовал разбор вымогательской группы VantaCore, которую отслеживает с июня 2026 года. Основные цели — организации в России и Беларуси, но среди пострадавших есть и филиалы этих компаний в Казахстане.
 Кто это
 По оценке Kaspersky, это ребрендинг группы Thor, о которой в прошлом году писали Positive Technologies. Thor работала только публичными инструментами и шифровала с помощью LockBit и Babuk. VantaCore обзавелась своим арсеналом:
