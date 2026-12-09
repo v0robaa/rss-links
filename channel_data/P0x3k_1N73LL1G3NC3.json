@@ -1,8 +1,15 @@
 {
   "channel": "P0x3k_1N73LL1G3NC3",
-  "last_update": "2026-12-08T21:16:12.577615+00:00",
-  "messages_count": 280,
+  "last_update": "2026-12-09T17:45:51.827404+00:00",
+  "messages_count": 281,
   "messages": [
+    {
+      "id": "472",
+      "title": "NemesIIS (CVE-2026-142748)",
+      "text": "NemesIIS (CVE-2026-142748)\nIIS and ASP.NET RCE\nArticle:\n• https://www.slcyber.io/research/nemesiis\n• https://www.aikido.dev/blog/nemesiis\nThx: https://t.me/xinfosec/348\n\n[Media: Фото]",
+      "link": "https://t.me/P0x3k_1N73LL1G3NC3/472",
+      "pub_date": "2026-12-09T15:41:46+00:00"
+    },
     {
       "id": "471",
       "title": "0xCr0ssCrush",

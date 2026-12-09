@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>1N73LL1G3NC3</title><link>https://t.me/P0x3k_1N73LL1G3NC3</link><description>Reborn…</description><language>ru</language><lastBuildDate>Thu, 03 Dec 2026 15:10:14 +0000</lastBuildDate><item><title>0xCr0ssCrush</title><link>https://t.me/P0x3k_1N73LL1G3NC3/471</link><description>0xCr0ssCrush
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>1N73LL1G3NC3</title><link>https://t.me/P0x3k_1N73LL1G3NC3</link><description>Reborn…</description><language>ru</language><lastBuildDate>Wed, 09 Dec 2026 15:41:46 +0000</lastBuildDate><item><title>NemesIIS (CVE-2026-142748)</title><link>https://t.me/P0x3k_1N73LL1G3NC3/472</link><description>NemesIIS (CVE-2026-142748)
+IIS and ASP.NET RCE
+Article:
+• https://www.slcyber.io/research/nemesiis
+• https://www.aikido.dev/blog/nemesiis
+Thx: https://t.me/xinfosec/348
+
+[Media: Фото]</description><pubDate>Wed, 09 Dec 2026 15:41:46 +0000</pubDate><guid isPermaLink="false">telegram_P0x3k_1N73LL1G3NC3_472</guid></item><item><title>0xCr0ssCrush</title><link>https://t.me/P0x3k_1N73LL1G3NC3/471</link><description>0xCr0ssCrush
 A Windows BYOVD research project covering the DCRCVDrv.sys and Alinubx.sys drivers. Both drivers were documented by eSentire’s Threat Response Unit in August 2026 as components of the Cruciferra malware-as-a-service loader, which terminates AV/EDR processes before payload delivery. These are not hypothetical primitives - they are abused in the wild, they are signed, and neither file was present in Microsoft’s enforced vulnerable-driver blocklist at the time of this research.
 
 [Media: Видео]</description><pubDate>Thu, 03 Dec 2026 15:10:14 +0000</pubDate><guid isPermaLink="false">telegram_P0x3k_1N73LL1G3NC3_471</guid></item><item><title>Zimbra Vulnerability Tracker</title><link>https://t.me/P0x3k_1N73LL1G3NC3/470</link><description>Zimbra Vulnerability Tracker

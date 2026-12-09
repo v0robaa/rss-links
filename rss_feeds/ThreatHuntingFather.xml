@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Threat Hunting Father 🦔</title><link>https://t.me/ThreatHuntingFather</link><description>All about Threat Hunting, detecting malicious activity</description><language>ru</language><lastBuildDate>Tue, 08 Dec 2026 21:16:19 +0000</lastBuildDate><item><title>🤖⚔️ Один промпт → Global Admin за 4 часа</title><link>https://t.me/ThreatHuntingFather/1563</link><description>🤖⚔️ Один промпт → Global Admin за 4 часа
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Threat Hunting Father 🦔</title><link>https://t.me/ThreatHuntingFather</link><description>All about Threat Hunting, detecting malicious activity</description><language>ru</language><lastBuildDate>Wed, 09 Dec 2026 17:45:58 +0000</lastBuildDate><item><title>💥 NemesIIS (CVE-2026-142748): уязвимость уже эксплуатируют</title><link>https://t.me/ThreatHuntingFather/1564</link><description>💥 NemesIIS (CVE-2026-142748): уязвимость уже эксплуатируют
+Это критическая уязвимость (CVSS 9.8): внедрение кода в классический ASP.NET на .NET Framework. Атакующему без авторизации хватает одного запроса, чтобы выполнить код от имени пула приложений. ASP.NET Core не затронут.
+📊 Huntress видит атаки примерно на 400 IIS-серверов в 200 организациях. Пока злоумышленники ограничиваются разведкой (whoami, ipconfig, netstat, net user)(или нет)
+🔍 Признаки атаки:
+• w3wp.exe запускает vbc.exe парами, а также cmd.exe или whoami.exe
+• В логах IIS встречаются цепочки /.../ и путь к WinSxS…default.aspx
+• Появляются файлы C:\Windows\TEMP\o_xxxxxx.txt
+🛡️Что делать:
+• Установить декабрьские обновления .NET Framework от 8 декабря и обязательно перезагрузить сервер: до ребута уязвимые компоненты остаются в памяти
+• Первыми обновлять серверы, доступные из интернета
+• Заодно закрыть iis2bleed (CVE-2026-145705): эта уязвимость в http.sys может слить ASP.NET machine key
+• Если сразу обновиться нельзя, временно убрать админ-порталы за VPN и включить правила WAF
+Ну или:
+Hunt for exploitation. In the IIS log, look for:
+• A path containing a curly or full-width double quotation mark followed by ,1), together with a Unicode line separator; Corelight’s detections and Akamai’s rule use the same characters.
+• A literal question mark inside the logged path, or a query string such as x, and many /.../ segments before a Windows/WinSxS/.../default.aspxpath
+• Several requests within a second with the same payload and different WinSxS component folder names, typically 404 then 200.
+• GET paths that name an o_[6 characters].txt file, payload requests with no User-Agent, and padding-only paths of 250 to 298 characters.
+• Do not rely on status code or response time.
+On the endpoint, look for:
+• w3wp.exe starting vbc.exe in pairs.
+• w3wp.exe starting cmd.exe with output redirected to C:\Windows\TEMP\o_[6 characters].txt, or a bare cmd /c echo NEMESIIS-RCE:... &amp; whoami, with whoami.exe, ipconfig.exe, tasklist.exe, NETSTAT.EXE, net.exe and ROUTE.EXE beneath it.
+• whoami.exe or HOSTNAME.EXEas a direct child of w3wp.exe.
+• set /a arithmetic on an 8-digit number minus 1 (e.g. set /a 12345678-1)
+🔗 Huntress: https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
+🔗 Технический разбор: https://www.slcyber.io/research/nemesiis-writeup
+#IIS #ASPNET #RCE
+
+[Media: Фото]</description><pubDate>Wed, 09 Dec 2026 17:18:15 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1564</guid></item><item><title>🤖⚔️ Один промпт → Global Admin за 4 часа</title><link>https://t.me/ThreatHuntingFather/1563</link><description>🤖⚔️ Один промпт → Global Admin за 4 часа
 Renzon Cruz, техдиректор по Incident Response в Unit 42, построил вымышленный финтех Mizan Chain в Azure: 15 VM, AD с синком в Entra ID, Kubernetes, портал за WAF. Потом он запустил на него автономного ИИ-агента ARTEX без кредов, с одним промптом.
 ⏱ 30 сек - база клиентов уже у агента
 ⏱ 1ч 47м - сертификат, привязанный к Domain Admin
@@ -11,7 +39,7 @@ Renzon Cruz, техдиректор по Incident Response в Unit 42, пост�
 🔗 https://agenticir.si/research/artex-vs-mizan-chain
 #DFIR #AgenticAI #ThreatHunting
 
-[Media: Видео]</description><pubDate>Tue, 08 Dec 2026 21:16:19 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1563</guid></item><item><title>Прикольный абуз Zabbix со стороны APT👀</title><link>https://t.me/ThreatHuntingFather/1562</link><description>Прикольный абуз Zabbix со стороны APT👀
+[Media: Видео]</description><pubDate>Wed, 09 Dec 2026 17:45:58 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1563</guid></item><item><title>Прикольный абуз Zabbix со стороны APT👀</title><link>https://t.me/ThreatHuntingFather/1562</link><description>Прикольный абуз Zabbix со стороны APT👀
 И целых 268 дней до детекта
 https://t.me/ptescalator/814
 

@@ -1,14 +1,21 @@
 {
   "channel": "ThreatHuntingFather",
-  "last_update": "2026-12-08T21:16:19.726620+00:00",
-  "messages_count": 348,
+  "last_update": "2026-12-09T17:45:58.809690+00:00",
+  "messages_count": 349,
   "messages": [
     {
       "id": "1563",
       "title": "🤖⚔️ Один промпт → Global Admin за 4 часа",
       "text": "🤖⚔️ Один промпт → Global Admin за 4 часа\nRenzon Cruz, техдиректор по Incident Response в Unit 42, построил вымышленный финтех Mizan Chain в Azure: 15 VM, AD с синком в Entra ID, Kubernetes, портал за WAF. Потом он запустил на него автономного ИИ-агента ARTEX без кредов, с одним промптом.\n⏱ 30 сек - база клиентов уже у агента\n⏱ 1ч 47м - сертификат, привязанный к Domain Admin\n⏱ 4ч 14м - Global Administrator в Entra ID\n🛡 Больше 2 700 алертов, первый пришёл через ~3,5 мин, когда данные уже ушли. Не заблокировано ничего.\n💡 Пять критов из шести дали засвеченные креды и слишком широкие права.\n📦 Автор выложил 400+ ГБ телеметрии: логи Azure и ELK, дампы памяти, образы дисков, pcap. Публичных данных об агентных атаках почти нет, и этот датасет даёт защитникам реальный кейс, чтобы тестировать свои детекты.\n🎬 На видео весь прогон.\n🔗 https://agenticir.si/research/artex-vs-mizan-chain\n#DFIR #AgenticAI #ThreatHunting\n\n[Media: Видео]",
       "link": "https://t.me/ThreatHuntingFather/1563",
-      "pub_date": "2026-12-08T21:16:19.706651+00:00"
+      "pub_date": "2026-12-09T17:45:58.785649+00:00"
+    },
+    {
+      "id": "1564",
+      "title": "💥 NemesIIS (CVE-2026-142748): уязвимость уже эксплуатируют",
+      "text": "💥 NemesIIS (CVE-2026-142748): уязвимость уже эксплуатируют\nЭто критическая уязвимость (CVSS 9.8): внедрение кода в классический ASP.NET на .NET Framework. Атакующему без авторизации хватает одного запроса, чтобы выполнить код от имени пула приложений. ASP.NET Core не затронут.\n📊 Huntress видит атаки примерно на 400 IIS-серверов в 200 организациях. Пока злоумышленники ограничиваются разведкой (whoami, ipconfig, netstat, net user)(или нет)\n🔍 Признаки атаки:\n• w3wp.exe запускает vbc.exe парами, а также cmd.exe или whoami.exe\n• В логах IIS встречаются цепочки /.../ и путь к WinSxS…default.aspx\n• Появляются файлы C:\\Windows\\TEMP\\o_xxxxxx.txt\n🛡️Что делать:\n• Установить декабрьские обновления .NET Framework от 8 декабря и обязательно перезагрузить сервер: до ребута уязвимые компоненты остаются в памяти\n• Первыми обновлять серверы, доступные из интернета\n• Заодно закрыть iis2bleed (CVE-2026-145705): эта уязвимость в http.sys может слить ASP.NET machine key\n• Если сразу обновиться нельзя, временно убрать админ-порталы за VPN и включить правила WAF\nНу или:\nHunt for exploitation. In the IIS log, look for:\n• A path containing a curly or full-width double quotation mark followed by ,1), together with a Unicode line separator; Corelight’s detections and Akamai’s rule use the same characters.\n• A literal question mark inside the logged path, or a query string such as x, and many /.../ segments before a Windows/WinSxS/.../default.aspxpath\n• Several requests within a second with the same payload and different WinSxS component folder names, typically 404 then 200.\n• GET paths that name an o_[6 characters].txt file, payload requests with no User-Agent, and padding-only paths of 250 to 298 characters.\n• Do not rely on status code or response time.\nOn the endpoint, look for:\n• w3wp.exe starting vbc.exe in pairs.\n• w3wp.exe starting cmd.exe with output redirected to C:\\Windows\\TEMP\\o_[6 characters].txt, or a bare cmd /c echo NEMESIIS-RCE:... & whoami, with whoami.exe, ipconfig.exe, tasklist.exe, NETSTAT.EXE, net.exe and ROUTE.EXE beneath it.\n• whoami.exe or HOSTNAME.EXEas a direct child of w3wp.exe.\n• set /a arithmetic on an 8-digit number minus 1 (e.g. set /a 12345678-1)\n🔗 Huntress: https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet\n🔗 Технический разбор: https://www.slcyber.io/research/nemesiis-writeup\n#IIS #ASPNET #RCE\n\n[Media: Фото]",
+      "link": "https://t.me/ThreatHuntingFather/1564",
+      "pub_date": "2026-12-09T17:18:15+00:00"
     },
     {
       "id": "1562",
