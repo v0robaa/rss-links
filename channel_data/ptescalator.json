@@ -1,8 +1,15 @@
 {
   "channel": "ptescalator",
-  "last_update": "2026-12-11T02:27:51.674749+00:00",
-  "messages_count": 192,
+  "last_update": "2026-12-11T20:38:48.506731+00:00",
+  "messages_count": 193,
   "messages": [
+    {
+      "id": "815",
+      "title": "Message 815",
+      "text": "",
+      "link": "https://t.me/ptescalator/815",
+      "pub_date": "2026-12-11T14:23:20+00:00"
+    },
     {
       "id": "814",
       "title": "Dark Poll: мониторинг с двойным дном 🕵️",
