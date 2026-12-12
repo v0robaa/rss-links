@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>1N73LL1G3NC3</title><link>https://t.me/P0x3k_1N73LL1G3NC3</link><description>Reborn…</description><language>ru</language><lastBuildDate>Wed, 09 Dec 2026 15:41:46 +0000</lastBuildDate><item><title>NemesIIS (CVE-2026-142748)</title><link>https://t.me/P0x3k_1N73LL1G3NC3/472</link><description>NemesIIS (CVE-2026-142748)
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>1N73LL1G3NC3</title><link>https://t.me/P0x3k_1N73LL1G3NC3</link><description>Reborn…</description><language>ru</language><lastBuildDate>Sat, 12 Dec 2026 12:24:17 +0000</lastBuildDate><item><title>💥 PoC</title><link>https://t.me/P0x3k_1N73LL1G3NC3/473</link><description>💥 PoC
+netdev2root: LPE to root on Debian based distros where the user belongs to the netdev group. I discovered this vulnerability while conducting agentic security research on Tails. It had already been reported but appears to be relatively unknown.
+PoC:
+🔗 github.com/sdushantha/netdev2root — GitHub - sdushantha/netdev2root
+#windows
+✍️ siddharth @sidheart · Source · 12.12.2026
+@xinfosec
+
+[Media: Фото]</description><pubDate>Sat, 12 Dec 2026 12:24:17 +0000</pubDate><guid isPermaLink="false">telegram_P0x3k_1N73LL1G3NC3_473</guid></item><item><title>NemesIIS (CVE-2026-142748)</title><link>https://t.me/P0x3k_1N73LL1G3NC3/472</link><description>NemesIIS (CVE-2026-142748)
 IIS and ASP.NET RCE
 Article:
 • https://www.slcyber.io/research/nemesiis

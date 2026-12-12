@@ -1,8 +1,15 @@
 {
   "channel": "P0x3k_1N73LL1G3NC3",
-  "last_update": "2026-12-11T20:38:29.144226+00:00",
-  "messages_count": 281,
+  "last_update": "2026-12-12T19:26:02.697164+00:00",
+  "messages_count": 282,
   "messages": [
+    {
+      "id": "473",
+      "title": "💥 PoC",
+      "text": "💥 PoC\nnetdev2root: LPE to root on Debian based distros where the user belongs to the netdev group. I discovered this vulnerability while conducting agentic security research on Tails. It had already been reported but appears to be relatively unknown.\nPoC:\n🔗 github.com/sdushantha/netdev2root — GitHub - sdushantha/netdev2root\n#windows\n✍️ siddharth @sidheart · Source · 12.12.2026\n@xinfosec\n\n[Media: Фото]",
+      "link": "https://t.me/P0x3k_1N73LL1G3NC3/473",
+      "pub_date": "2026-12-12T12:24:17+00:00"
+    },
     {
       "id": "472",
       "title": "NemesIIS (CVE-2026-142748)",
