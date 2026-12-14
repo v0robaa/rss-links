@@ -1,8 +1,15 @@
 {
   "channel": "P0x3k_1N73LL1G3NC3",
-  "last_update": "2026-12-13T18:56:42.467862+00:00",
-  "messages_count": 282,
+  "last_update": "2026-12-14T20:37:27.035594+00:00",
+  "messages_count": 283,
   "messages": [
+    {
+      "id": "474",
+      "title": "Red Team Initial Access in 2026",
+      "text": "Red Team Initial Access in 2026\nA practitioner’s breakdown of modern initial access covering what works, what doesn’t, and why your Stage 1 implant should never come from a public repo.\n\n[Media: Фото]",
+      "link": "https://t.me/P0x3k_1N73LL1G3NC3/474",
+      "pub_date": "2026-12-14T04:01:56+00:00"
+    },
     {
       "id": "473",
       "title": "💥 PoC",
