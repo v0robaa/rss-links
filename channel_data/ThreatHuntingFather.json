@@ -1,8 +1,15 @@
 {
   "channel": "ThreatHuntingFather",
-  "last_update": "2026-12-16T00:08:51.822918+00:00",
-  "messages_count": 354,
+  "last_update": "2026-12-16T15:14:36.377877+00:00",
+  "messages_count": 355,
   "messages": [
+    {
+      "id": "1572",
+      "title": "NemesIIS in the Wild: What 203 Exposed Open Directories Reveal About CVE-2026-142748 Exploitation",
+      "text": "NemesIIS in the Wild: What 203 Exposed Open Directories Reveal About CVE-2026-142748 Exploitation\nSource: Hunt.io\nKey takeaways\n• We found NemesIIS-named tooling on 203 exposed host:port endpoints in our open-directory data. The earliest appeared December 9, 2026, one day after the patch.\n• Two victims returned SYSTEM-level proof in their own traffic: one echoed nt authority\\system in a raw IIS response, the other was running a Havoc implant with full host reconnaissance behind it. A third host reached a SYSTEM token without confirmed command execution. Two more operators record SYSTEM in their own logs, which we rate high confidence rather than proven.\n• One operator’s tool server logged 59 external hosts downloading GodPotato, PrintSpoofer and a DLL on December 11 and 12.\n• The Russian-language pipeline also spent a day inside a honeypot. We do not count that network as a victim.\n• The exposed surface is large: about 1.76 million internet-facing IIS 10.0 servers, plus about 258,000 IIS 8.5 servers on Windows Server 2012 R2, which gets no patch.\n• Not every NemesIIS directory is hostile. Bug-bounty hunters, HackTheBox labs and defenders’ hardening scripts sit in the same data, and we excluded them.\n• Patch now, isolate Windows Server 2012 hosts that cannot be patched, and hunt back to December 9.\n🔗 https://hunt.io/blog/nemesiis-cve-2026-142748-exploitation-open-directories#MITRE_ATTCK_techniques",
+      "link": "https://t.me/ThreatHuntingFather/1572",
+      "pub_date": "2026-12-16T08:46:25+00:00"
+    },
     {
       "id": "1571",
       "title": "PLUME CASTLE: от bootkit’а на NetScaler до памяти Windows",
