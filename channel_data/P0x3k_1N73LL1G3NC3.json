@@ -1,8 +1,15 @@
 {
   "channel": "P0x3k_1N73LL1G3NC3",
-  "last_update": "2026-12-17T10:52:13.596997+00:00",
-  "messages_count": 283,
+  "last_update": "2026-12-17T18:54:27.234185+00:00",
+  "messages_count": 284,
   "messages": [
+    {
+      "id": "475",
+      "title": "Dirty Wrap – Linux LPE (CVE-2026-145930)",
+      "text": "Dirty Wrap – Linux LPE (CVE-2026-145930)\nA bug in the Linux kernel's TLS module lets any local user change the cached contents of files it can only read. The exploit uses it to rewrite su in memory and become root on every kernel since 2018.\nExploit: https://agus.red/writeups/dirty-wrap/DirtyWrap.py\n\n[Media: Фото]",
+      "link": "https://t.me/P0x3k_1N73LL1G3NC3/475",
+      "pub_date": "2026-12-17T11:15:27+00:00"
+    },
     {
       "id": "474",
       "title": "Red Team Initial Access in 2026",

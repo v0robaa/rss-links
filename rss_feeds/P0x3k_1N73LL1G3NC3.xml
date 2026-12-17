@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>1N73LL1G3NC3</title><link>https://t.me/P0x3k_1N73LL1G3NC3</link><description>Reborn…</description><language>ru</language><lastBuildDate>Mon, 14 Dec 2026 04:01:56 +0000</lastBuildDate><item><title>Red Team Initial Access in 2026</title><link>https://t.me/P0x3k_1N73LL1G3NC3/474</link><description>Red Team Initial Access in 2026
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>1N73LL1G3NC3</title><link>https://t.me/P0x3k_1N73LL1G3NC3</link><description>Reborn…</description><language>ru</language><lastBuildDate>Thu, 17 Dec 2026 11:15:27 +0000</lastBuildDate><item><title>Dirty Wrap – Linux LPE (CVE-2026-145930)</title><link>https://t.me/P0x3k_1N73LL1G3NC3/475</link><description>Dirty Wrap – Linux LPE (CVE-2026-145930)
+A bug in the Linux kernel's TLS module lets any local user change the cached contents of files it can only read. The exploit uses it to rewrite su in memory and become root on every kernel since 2018.
+Exploit: https://agus.red/writeups/dirty-wrap/DirtyWrap.py
+
+[Media: Фото]</description><pubDate>Thu, 17 Dec 2026 11:15:27 +0000</pubDate><guid isPermaLink="false">telegram_P0x3k_1N73LL1G3NC3_475</guid></item><item><title>Red Team Initial Access in 2026</title><link>https://t.me/P0x3k_1N73LL1G3NC3/474</link><description>Red Team Initial Access in 2026
 A practitioner’s breakdown of modern initial access covering what works, what doesn’t, and why your Stage 1 implant should never come from a public repo.
 
 [Media: Фото]</description><pubDate>Mon, 14 Dec 2026 04:01:56 +0000</pubDate><guid isPermaLink="false">telegram_P0x3k_1N73LL1G3NC3_474</guid></item><item><title>💥 PoC</title><link>https://t.me/P0x3k_1N73LL1G3NC3/473</link><description>💥 PoC
