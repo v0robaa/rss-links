@@ -1,5 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Threat Hunting Father 🦔</title><link>https://t.me/ThreatHuntingFather</link><description>All about Threat Hunting, detecting malicious activity</description><language>ru</language><lastBuildDate>Wed, 16 Dec 2026 08:46:25 +0000</lastBuildDate><item><title>NemesIIS in the Wild: What 203 Exposed Open Directories Reveal About CVE-2026-142748 Exploitation</title><link>https://t.me/ThreatHuntingFather/1572</link><description>NemesIIS in the Wild: What 203 Exposed Open Directories Reveal About CVE-2026-142748 Exploitation
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Threat Hunting Father 🦔</title><link>https://t.me/ThreatHuntingFather</link><description>All about Threat Hunting, detecting malicious activity</description><language>ru</language><lastBuildDate>Thu, 17 Dec 2026 07:53:52 +0000</lastBuildDate><item><title>🚨 CVE-2026-131524: Cisco ASA / FTD critical RCE exploited in the wild</title><link>https://t.me/ThreatHuntingFather/1573</link><description>🚨 CVE-2026-131524: Cisco ASA / FTD critical RCE exploited in the wild
+Cisco выпустила предупреждение о критической уязвимости CVE-2026-131524, затрагивающей VPN web server в Cisco Secure Firewall ASA и FTD. Эксплуатация данной уязвимости позволяет удалённому злоумышленнику без аутентификации выполнить произвольный код на устройстве с привилегиями root.
+Под угрозой находятся устройства, на которых используются уязвимые версии ПО и активированы следующие функции:
+• SSL VPN (webvpn);
+• IKEv2 Remote Access VPN с включённым Client Services.
+Cisco отдельно уточняет, что Secure Firewall Management Center (FMC) Software данной проблеме не подвержен.
+🔥 Активная эксплуатация
+По информации Cisco PSIRT, сведения об эксплуатации CVE-2026-131524 в реальных атаках поступили ещё в ноябре 2026 года.
+На момент публикации обходные решения отсутствуют. Единственный способ устранения уязвимости — установка соответствующего обновления безопасности. Учитывая то, что SSL VPN очень часто встречается на периметре, есть высокий риск компрометаций организаций и в Казахстане, особенно операторами занимающимися Access Brokering.
+🛡 Рекомендации для организаций
+1. Проверить используемые версии Cisco ASA и FTD с помощью Cisco Software Checker
+2. Определить наличие включённых SSL VPN и IKEv2 Remote Access VPN
+3. До обновления сохранить доступные журналы и другие артефакты для последующего анализа
+4. Проверить устройства на признаки компрометации и подозрительную активность
+5. Обновить каждое устройство до исправленной версии соответствующей ветки ПО
+⚠️ Важный нюанс: исправления, выпущенные в рамках September 2026 Hardening Advisory, не устраняют четыре отдельные уязвимости SSL VPN. Для получения наиболее полного покрытия исправлениями необходимо дополнительно свериться с отдельным advisory Cisco по SSL VPN.
+📎 Официальный advisory:
+https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV
+🧢 s0ld13r
+
+[Media: Фото]</description><pubDate>Thu, 17 Dec 2026 07:53:52 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1573</guid></item><item><title>NemesIIS in the Wild: What 203 Exposed Open Directories Reveal About CVE-2026-142748 Exploitation</title><link>https://t.me/ThreatHuntingFather/1572</link><description>NemesIIS in the Wild: What 203 Exposed Open Directories Reveal About CVE-2026-142748 Exploitation
 Source: Hunt.io
 Key takeaways
 • We found NemesIIS-named tooling on 203 exposed host:port endpoints in our open-directory data. The earliest appeared December 9, 2026, one day after the patch.

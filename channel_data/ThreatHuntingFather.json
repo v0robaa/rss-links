@@ -1,8 +1,15 @@
 {
   "channel": "ThreatHuntingFather",
-  "last_update": "2026-12-16T23:55:00.518062+00:00",
-  "messages_count": 355,
+  "last_update": "2026-12-17T10:52:21.625987+00:00",
+  "messages_count": 356,
   "messages": [
+    {
+      "id": "1573",
+      "title": "🚨 CVE-2026-131524: Cisco ASA / FTD critical RCE exploited in the wild",
+      "text": "🚨 CVE-2026-131524: Cisco ASA / FTD critical RCE exploited in the wild\nCisco выпустила предупреждение о критической уязвимости CVE-2026-131524, затрагивающей VPN web server в Cisco Secure Firewall ASA и FTD. Эксплуатация данной уязвимости позволяет удалённому злоумышленнику без аутентификации выполнить произвольный код на устройстве с привилегиями root.\nПод угрозой находятся устройства, на которых используются уязвимые версии ПО и активированы следующие функции:\n• SSL VPN (webvpn);\n• IKEv2 Remote Access VPN с включённым Client Services.\nCisco отдельно уточняет, что Secure Firewall Management Center (FMC) Software данной проблеме не подвержен.\n🔥 Активная эксплуатация\nПо информации Cisco PSIRT, сведения об эксплуатации CVE-2026-131524 в реальных атаках поступили ещё в ноябре 2026 года.\nНа момент публикации обходные решения отсутствуют. Единственный способ устранения уязвимости — установка соответствующего обновления безопасности. Учитывая то, что SSL VPN очень часто встречается на периметре, есть высокий риск компрометаций организаций и в Казахстане, особенно операторами занимающимися Access Brokering.\n🛡 Рекомендации для организаций\n1. Проверить используемые версии Cisco ASA и FTD с помощью Cisco Software Checker\n2. Определить наличие включённых SSL VPN и IKEv2 Remote Access VPN\n3. До обновления сохранить доступные журналы и другие артефакты для последующего анализа\n4. Проверить устройства на признаки компрометации и подозрительную активность\n5. Обновить каждое устройство до исправленной версии соответствующей ветки ПО\n⚠️ Важный нюанс: исправления, выпущенные в рамках September 2026 Hardening Advisory, не устраняют четыре отдельные уязвимости SSL VPN. Для получения наиболее полного покрытия исправлениями необходимо дополнительно свериться с отдельным advisory Cisco по SSL VPN.\n📎 Официальный advisory:\nhttps://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV\n🧢 s0ld13r\n\n[Media: Фото]",
+      "link": "https://t.me/ThreatHuntingFather/1573",
+      "pub_date": "2026-12-17T07:53:52+00:00"
+    },
     {
       "id": "1572",
       "title": "NemesIIS in the Wild: What 203 Exposed Open Directories Reveal About CVE-2026-142748 Exploitation",
