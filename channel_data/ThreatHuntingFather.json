@@ -1,8 +1,15 @@
 {
   "channel": "ThreatHuntingFather",
-  "last_update": "2026-12-18T10:26:29.065746+00:00",
-  "messages_count": 356,
+  "last_update": "2026-12-18T18:43:28.265779+00:00",
+  "messages_count": 357,
   "messages": [
+    {
+      "id": "1574",
+      "title": "🕵️ Recovering Chrome Incognito History from Discord",
+      "text": "🕵️ Recovering Chrome Incognito History from Discord\nЛина Л., основательница XINTRA, проверила, что остаётся от инкогнито-сессии после закрытия браузера. Следы инкогнито нашлись в посторонних процессах: explorer.exe и discord.exe.\n🔬 Что удалось достать\n🔳 Окно инкогнито закрыто, Chrome работает: полные URL из памяти самого Chrome и заголовки страниц из Explorer и Discord.\n🔳 Chrome завершён полностью: заголовки из Explorer и Discord. Автор упоминает и полные URL, но, по описанию скрипта, после выхода они не сохраняются.\n🔳 Срок жизни непредсказуем. В одном тесте заголовок нашёлся в Explorer через 5 минут после выхода из Chrome, в другом исчез в пределах 4 минут. С Discord часть прогонов дала результат, часть нет.\n❓ Откуда это в Explorer\nWindows берёт заголовки окон для кнопок и подсказок на панели задач, превью и Snap. Инкогнито на это не влияет. Об изменениях окон система уведомляет через HSHELL_REDRAW и EVENT_OBJECT_NAMECHANGE. Автор предполагает, что так копии и попадают в Explorer, но прямо называет это догадкой.\nЛюбопытная деталь: попадались строки вида «Приложение, правая нижняя четверть, 50% ширины». Похоже на подпись Snap для специальных возможностей, куда вместе с положением окна попал и его заголовок.\n❓ Откуда это в Discord\nУ автора включены определение активности и игровой оверлей. Первая гипотеза: Discord читает заголовки окон, чтобы понять, чем занят пользователь. Как он может это делать:\n🔳 опрашивать активное окно: GetForegroundWindow + GetWindowTextW\n🔳 следить за сменой фокуса: SetWinEventHook(EVENT_SYSTEM_FOREGROUND)\n🔳 перебирать все окна: EnumWindows + GetWindowTextW\nЕщё один кандидат: демонстрация экрана. Какая функция отвечает за это, пока не установлено. И строки в памяти не доказывают, что Discord хранит их на диске или куда-то отправляет.\n🛠 Как работает incognito2timeline\nСкрипт на Python читает память запущенных процессов, ищет URL и строки с окончанием «- Google Chrome», затем сверяет их с History и файлами профиля. Инкогнито в профиль ничего не пишет, поэтому находки, которые прошли фильтры и отсутствуют на диске, получают метку incognito mode.\n🔳 --mode live: Chrome ещё запущен\n🔳 --mode post-exit: Chrome закрыт\n🔳 --all: добавить к режиму, чтобы искать заголовки и в остальных процессах\n📖 Статья: https://www.inversecos.com/2026/12/recovering-chrome-incognito-history.html\n📱 Скрипт: https://github.com/inversecos/incognito2timeline\nhttps://youtu.be/tAEQZDd9YBk\n#DFIR #forensics #Windows",
+      "link": "https://t.me/ThreatHuntingFather/1574",
+      "pub_date": "2026-12-18T14:21:31+00:00"
+    },
     {
       "id": "1573",
       "title": "🚨 CVE-2026-131524: Cisco ASA / FTD critical RCE exploited in the wild",

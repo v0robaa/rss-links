@@ -1,8 +1,15 @@
 {
   "channel": "ptescalator",
-  "last_update": "2026-12-18T10:26:43.653223+00:00",
-  "messages_count": 193,
+  "last_update": "2026-12-18T18:43:46.395942+00:00",
+  "messages_count": 194,
   "messages": [
+    {
+      "id": "816",
+      "title": "Message 816",
+      "text": "",
+      "link": "https://t.me/ptescalator/816",
+      "pub_date": "2026-12-18T16:53:12+00:00"
+    },
     {
       "id": "815",
       "title": "Message 815",

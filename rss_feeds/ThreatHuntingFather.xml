@@ -1,5 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Threat Hunting Father 🦔</title><link>https://t.me/ThreatHuntingFather</link><description>All about Threat Hunting, detecting malicious activity</description><language>ru</language><lastBuildDate>Thu, 17 Dec 2026 07:53:52 +0000</lastBuildDate><item><title>🚨 CVE-2026-131524: Cisco ASA / FTD critical RCE exploited in the wild</title><link>https://t.me/ThreatHuntingFather/1573</link><description>🚨 CVE-2026-131524: Cisco ASA / FTD critical RCE exploited in the wild
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Threat Hunting Father 🦔</title><link>https://t.me/ThreatHuntingFather</link><description>All about Threat Hunting, detecting malicious activity</description><language>ru</language><lastBuildDate>Fri, 18 Dec 2026 14:21:31 +0000</lastBuildDate><item><title>🕵️ Recovering Chrome Incognito History from Discord</title><link>https://t.me/ThreatHuntingFather/1574</link><description>🕵️ Recovering Chrome Incognito History from Discord
+Лина Л., основательница XINTRA, проверила, что остаётся от инкогнито-сессии после закрытия браузера. Следы инкогнито нашлись в посторонних процессах: explorer.exe и discord.exe.
+🔬 Что удалось достать
+🔳 Окно инкогнито закрыто, Chrome работает: полные URL из памяти самого Chrome и заголовки страниц из Explorer и Discord.
+🔳 Chrome завершён полностью: заголовки из Explorer и Discord. Автор упоминает и полные URL, но, по описанию скрипта, после выхода они не сохраняются.
+🔳 Срок жизни непредсказуем. В одном тесте заголовок нашёлся в Explorer через 5 минут после выхода из Chrome, в другом исчез в пределах 4 минут. С Discord часть прогонов дала результат, часть нет.
+❓ Откуда это в Explorer
+Windows берёт заголовки окон для кнопок и подсказок на панели задач, превью и Snap. Инкогнито на это не влияет. Об изменениях окон система уведомляет через HSHELL_REDRAW и EVENT_OBJECT_NAMECHANGE. Автор предполагает, что так копии и попадают в Explorer, но прямо называет это догадкой.
+Любопытная деталь: попадались строки вида «Приложение, правая нижняя четверть, 50% ширины». Похоже на подпись Snap для специальных возможностей, куда вместе с положением окна попал и его заголовок.
+❓ Откуда это в Discord
+У автора включены определение активности и игровой оверлей. Первая гипотеза: Discord читает заголовки окон, чтобы понять, чем занят пользователь. Как он может это делать:
+🔳 опрашивать активное окно: GetForegroundWindow + GetWindowTextW
+🔳 следить за сменой фокуса: SetWinEventHook(EVENT_SYSTEM_FOREGROUND)
+🔳 перебирать все окна: EnumWindows + GetWindowTextW
+Ещё один кандидат: демонстрация экрана. Какая функция отвечает за это, пока не установлено. И строки в памяти не доказывают, что Discord хранит их на диске или куда-то отправляет.
+🛠 Как работает incognito2timeline
+Скрипт на Python читает память запущенных процессов, ищет URL и строки с окончанием «- Google Chrome», затем сверяет их с History и файлами профиля. Инкогнито в профиль ничего не пишет, поэтому находки, которые прошли фильтры и отсутствуют на диске, получают метку incognito mode.
+🔳 --mode live: Chrome ещё запущен
+🔳 --mode post-exit: Chrome закрыт
+🔳 --all: добавить к режиму, чтобы искать заголовки и в остальных процессах
+📖 Статья: https://www.inversecos.com/2026/12/recovering-chrome-incognito-history.html
+📱 Скрипт: https://github.com/inversecos/incognito2timeline
+https://youtu.be/tAEQZDd9YBk
+#DFIR #forensics #Windows</description><pubDate>Fri, 18 Dec 2026 14:21:31 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1574</guid></item><item><title>🚨 CVE-2026-131524: Cisco ASA / FTD critical RCE exploited in the wild</title><link>https://t.me/ThreatHuntingFather/1573</link><description>🚨 CVE-2026-131524: Cisco ASA / FTD critical RCE exploited in the wild
 Cisco выпустила предупреждение о критической уязвимости CVE-2026-131524, затрагивающей VPN web server в Cisco Secure Firewall ASA и FTD. Эксплуатация данной уязвимости позволяет удалённому злоумышленнику без аутентификации выполнить произвольный код на устройстве с привилегиями root.
 Под угрозой находятся устройства, на которых используются уязвимые версии ПО и активированы следующие функции:
 • SSL VPN (webvpn);
