@@ -1,8 +1,15 @@
 {
   "channel": "P0x3k_1N73LL1G3NC3",
-  "last_update": "2026-12-19T18:11:17.296608+00:00",
-  "messages_count": 284,
+  "last_update": "2026-12-20T09:59:31.045993+00:00",
+  "messages_count": 285,
   "messages": [
+    {
+      "id": "476",
+      "title": "Boost channel",
+      "text": "Boost channel\n\n[Media: Фото]",
+      "link": "https://t.me/P0x3k_1N73LL1G3NC3/476",
+      "pub_date": "2026-12-19T18:29:43+00:00"
+    },
     {
       "id": "475",
       "title": "Dirty Wrap – Linux LPE (CVE-2026-145930)",
