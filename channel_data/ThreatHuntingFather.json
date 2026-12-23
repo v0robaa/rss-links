@@ -1,8 +1,15 @@
 {
   "channel": "ThreatHuntingFather",
-  "last_update": "2026-12-22T20:17:48.908812+00:00",
-  "messages_count": 358,
+  "last_update": "2026-12-23T11:18:39.332084+00:00",
+  "messages_count": 359,
   "messages": [
+    {
+      "id": "1576",
+      "title": "Модель-пустышка с reverse shell внутри 🥒",
+      "text": "Модель-пустышка с reverse shell внутри 🥒\nKaspersky разобрала вредоносные pickle-файлы. То, что pickle выполняет код при загрузке, давно известно. Интереснее, во что его заворачивают.\n1. Фейковая модель на Hugging Face\nstar23-baller13.tar.gz от автора star23. Меньше 10 тысяч параметров, данные, вероятно, случайные: структура нужна, чтобы файл сошёл за настоящую модель. Остальные файлы автора заражены так же.\ndata.pkl → builtins.exec → 136.243.156[.]120:53252 → sh или powershell.exe\n2. Pickle как слой внутри PyInstaller\ncs.pyc → Base64 → pickle.loads → exec → shellcode в память → новый поток\nЕсть варианты, где shellcode лежит на внешнем сервере под AES + Base64.\nОстальное попроще\n• Linux: curl, при неудаче Python → bins.sh в /tmp/.9qi7xr → майнер, который статья относит к PoeLLM со ссылкой на Lumen\n• Python-загрузчики второй стадии через eval / exec\nЦифры: в июне 81 уникальный вредоносный pickle, в июле 513, в августе 599.\n🔗 https://securelist.ru/python-pickle-exploitation/118160/\n\n[Media: Фото]",
+      "link": "https://t.me/ThreatHuntingFather/1576",
+      "pub_date": "2026-12-23T10:47:02+00:00"
+    },
     {
       "id": "1575",
       "title": "https://lolaofs.htora.dev/",

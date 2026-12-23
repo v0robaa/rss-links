@@ -1,5 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Threat Hunting Father 🦔</title><link>https://t.me/ThreatHuntingFather</link><description>All about Threat Hunting, detecting malicious activity</description><language>ru</language><lastBuildDate>Mon, 21 Dec 2026 05:53:15 +0000</lastBuildDate><item><title>https://lolaofs.htora.dev/</title><link>https://t.me/ThreatHuntingFather/1575</link><description>https://lolaofs.htora.dev/</description><pubDate>Mon, 21 Dec 2026 05:53:15 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1575</guid></item><item><title>🕵️ Recovering Chrome Incognito History from Discord</title><link>https://t.me/ThreatHuntingFather/1574</link><description>🕵️ Recovering Chrome Incognito History from Discord
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Threat Hunting Father 🦔</title><link>https://t.me/ThreatHuntingFather</link><description>All about Threat Hunting, detecting malicious activity</description><language>ru</language><lastBuildDate>Wed, 23 Dec 2026 10:47:02 +0000</lastBuildDate><item><title>Модель-пустышка с reverse shell внутри 🥒</title><link>https://t.me/ThreatHuntingFather/1576</link><description>Модель-пустышка с reverse shell внутри 🥒
+Kaspersky разобрала вредоносные pickle-файлы. То, что pickle выполняет код при загрузке, давно известно. Интереснее, во что его заворачивают.
+1. Фейковая модель на Hugging Face
+star23-baller13.tar.gz от автора star23. Меньше 10 тысяч параметров, данные, вероятно, случайные: структура нужна, чтобы файл сошёл за настоящую модель. Остальные файлы автора заражены так же.
+data.pkl → builtins.exec → 136.243.156[.]120:53252 → sh или powershell.exe
+2. Pickle как слой внутри PyInstaller
+cs.pyc → Base64 → pickle.loads → exec → shellcode в память → новый поток
+Есть варианты, где shellcode лежит на внешнем сервере под AES + Base64.
+Остальное попроще
+• Linux: curl, при неудаче Python → bins.sh в /tmp/.9qi7xr → майнер, который статья относит к PoeLLM со ссылкой на Lumen
+• Python-загрузчики второй стадии через eval / exec
+Цифры: в июне 81 уникальный вредоносный pickle, в июле 513, в августе 599.
+🔗 https://securelist.ru/python-pickle-exploitation/118160/
+
+[Media: Фото]</description><pubDate>Wed, 23 Dec 2026 10:47:02 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1576</guid></item><item><title>https://lolaofs.htora.dev/</title><link>https://t.me/ThreatHuntingFather/1575</link><description>https://lolaofs.htora.dev/</description><pubDate>Mon, 21 Dec 2026 05:53:15 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1575</guid></item><item><title>🕵️ Recovering Chrome Incognito History from Discord</title><link>https://t.me/ThreatHuntingFather/1574</link><description>🕵️ Recovering Chrome Incognito History from Discord
 Лина Л., основательница XINTRA, проверила, что остаётся от инкогнито-сессии после закрытия браузера. Следы инкогнито нашлись в посторонних процессах: explorer.exe и discord.exe.
 🔬 Что удалось достать
 🔳 Окно инкогнито закрыто, Chrome работает: полные URL из памяти самого Chrome и заголовки страниц из Explorer и Discord.
