@@ -1,8 +1,15 @@
 {
   "channel": "ThreatHuntingFather",
-  "last_update": "2026-12-23T19:52:13.401013+00:00",
-  "messages_count": 360,
+  "last_update": "2026-12-24T11:17:54.207639+00:00",
+  "messages_count": 361,
   "messages": [
+    {
+      "id": "1586",
+      "title": "Ну всё, третхантеров заменили",
+      "text": "Ну всё, третхантеров заменили\nРасходимся. С 22 декабря в превью Microsoft Perception живёт Threat Hunting Agent: скармливаешь ему threat intel, он сам идёт в телеметрию и возвращается с вердиктом, от Impacted до No evidence of impact.\nПовод: ARTEX, Microsoft видит его и у госгруппировок, и у киберкрайма. За неполные три месяца насчитали 12 551 хост в 71 стране, потенциально связанный с ним.\nПосле агента человеку остаётся воспроизвести запросы, проверить находки и решить, что изолировать и чинить. То есть остаётся хантинг.\nВишенка из статьи😂: Insufficient information. Агент  освоил главную фразу профессии: «логов нет».\nГипотезы, контекст и вопрос «почему этот сервер вообще не шлёт логи?» по-прежнему на вас.\nhttps://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+      "link": "https://t.me/ThreatHuntingFather/1586",
+      "pub_date": "2026-12-24T04:46:01+00:00"
+    },
     {
       "id": "1585",
       "title": "Насыпьте на новое железо😪",
