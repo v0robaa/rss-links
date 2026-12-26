@@ -1,8 +1,15 @@
 {
   "channel": "ThreatHuntingFather",
-  "last_update": "2026-12-26T10:53:14.938455+00:00",
-  "messages_count": 362,
+  "last_update": "2026-12-26T18:43:04.661689+00:00",
+  "messages_count": 363,
   "messages": [
+    {
+      "id": "1588",
+      "title": "https://github.com/huggingface/funes",
+      "text": "https://github.com/huggingface/funes",
+      "link": "https://t.me/ThreatHuntingFather/1588",
+      "pub_date": "2026-12-26T11:46:55+00:00"
+    },
     {
       "id": "1587",
       "title": "https://github.com/AISecurityConsortium/AIGoat",
