@@ -1,8 +1,15 @@
 {
   "channel": "ThreatHuntingFather",
-  "last_update": "2026-12-25T19:41:06.265999+00:00",
-  "messages_count": 361,
+  "last_update": "2026-12-26T10:53:14.938455+00:00",
+  "messages_count": 362,
   "messages": [
+    {
+      "id": "1587",
+      "title": "https://github.com/AISecurityConsortium/AIGoat",
+      "text": "https://github.com/AISecurityConsortium/AIGoat",
+      "link": "https://t.me/ThreatHuntingFather/1587",
+      "pub_date": "2026-12-26T04:21:01+00:00"
+    },
     {
       "id": "1586",
       "title": "Ну всё, третхантеров заменили",
