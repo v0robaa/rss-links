@@ -1,5 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Threat Hunting Father 🦔</title><link>https://t.me/ThreatHuntingFather</link><description>All about Threat Hunting, detecting malicious activity</description><language>ru</language><lastBuildDate>Sat, 26 Dec 2026 11:46:55 +0000</lastBuildDate><item><title>https://github.com/huggingface/funes</title><link>https://t.me/ThreatHuntingFather/1588</link><description>https://github.com/huggingface/funes</description><pubDate>Sat, 26 Dec 2026 11:46:55 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1588</guid></item><item><title>https://github.com/AISecurityConsortium/AIGoat</title><link>https://t.me/ThreatHuntingFather/1587</link><description>https://github.com/AISecurityConsortium/AIGoat</description><pubDate>Sat, 26 Dec 2026 04:21:01 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1587</guid></item><item><title>Ну всё, третхантеров заменили</title><link>https://t.me/ThreatHuntingFather/1586</link><description>Ну всё, третхантеров заменили
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Threat Hunting Father 🦔</title><link>https://t.me/ThreatHuntingFather</link><description>All about Threat Hunting, detecting malicious activity</description><language>ru</language><lastBuildDate>Mon, 28 Dec 2026 17:03:16 +0000</lastBuildDate><item><title>🔍 PacketTriage - автоматический анализ сетевого трафика</title><link>https://t.me/ThreatHuntingFather/1589</link><description>🔍 PacketTriage - автоматический анализ сетевого трафика
+Бесплатная open-source утилита для диагностики сетевых проблем и расследования инцидентов ИБ. Скармливаете ей PCAP или PCAPNG, получаете результаты анализа с пояснениями, предполагаемыми причинами проблем, рекомендациями и готовыми фильтрами для проверки в Wireshark и построением визуальной карты воздействий и пакетов трафика.
+Более 330 сигнатур, из интересного:
+1. Выявление проблем с DNS, DHCP, TCP, TLS, потерями пакетов и задержками.
+2. Обнаружение признаков атак и подозрительной сетевой активности.
+3. Поиск учетных данных, передаваемых открытым текстом.
+4. Построение топологии сети, инвентаризация устройств и географическая карта соединений.
+5. Граф расследования и хронология инцидента.
+6. Сравнение двух дампов трафика до и после внесения изменений в инфраструктуру.
+7. Анонимизация PCAP перед передачей третьим лицам.
+8. Интеграция с VirusTotal, экспорт отчетов в PDF, HTML и JSON.
+Что особенно понравилось - работает прямо в браузере, обработка происходит локально. Можно скачать один HTML-файл и пользоваться вообще без интернета. Есть и CLI для автоматизации.
+Попробовать можно даже без собственного дампа, имеются встроенные примеры. Проект пока в beta, результаты детектирования стоит перепроверять.
+🔗 https://github.com/devzeroo/PacketTriage
+#tools #network #dfir #pcap #wireshark
+
+[Media: Фото]</description><pubDate>Mon, 28 Dec 2026 17:03:16 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1589</guid></item><item><title>https://github.com/huggingface/funes</title><link>https://t.me/ThreatHuntingFather/1588</link><description>https://github.com/huggingface/funes</description><pubDate>Sat, 26 Dec 2026 11:46:55 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1588</guid></item><item><title>https://github.com/AISecurityConsortium/AIGoat</title><link>https://t.me/ThreatHuntingFather/1587</link><description>https://github.com/AISecurityConsortium/AIGoat</description><pubDate>Sat, 26 Dec 2026 04:21:01 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1587</guid></item><item><title>Ну всё, третхантеров заменили</title><link>https://t.me/ThreatHuntingFather/1586</link><description>Ну всё, третхантеров заменили
 Расходимся. С 22 декабря в превью Microsoft Perception живёт Threat Hunting Agent: скармливаешь ему threat intel, он сам идёт в телеметрию и возвращается с вердиктом, от Impacted до No evidence of impact.
 Повод: ARTEX, Microsoft видит его и у госгруппировок, и у киберкрайма. За неполные три месяца насчитали 12 551 хост в 71 стране, потенциально связанный с ним.
 После агента человеку остаётся воспроизвести запросы, проверить находки и решить, что изолировать и чинить. То есть остаётся хантинг.
