@@ -1,8 +1,15 @@
 {
   "channel": "SecLabNews",
-  "last_update": "2026-12-30T20:38:12.025907+00:00",
-  "messages_count": 1455,
+  "last_update": "2026-12-31T12:03:11.136960+00:00",
+  "messages_count": 1456,
   "messages": [
+    {
+      "id": "18588",
+      "title": "Message 18588",
+      "text": "\n\n[Media: Фото]",
+      "link": "https://t.me/SecLabNews/18588",
+      "pub_date": "2026-12-31T08:34:38+00:00"
+    },
     {
       "id": "18587",
       "title": "🚀Маск решил монополизировать Луну, пока Европа рисует презентации про 5 спутников",
