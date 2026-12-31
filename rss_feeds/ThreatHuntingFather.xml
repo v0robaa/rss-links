@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Threat Hunting Father 🦔</title><link>https://t.me/ThreatHuntingFather</link><description>All about Threat Hunting, detecting malicious activity</description><language>ru</language><lastBuildDate>Mon, 28 Dec 2026 17:03:16 +0000</lastBuildDate><item><title>🔍 PacketTriage - автоматический анализ сетевого трафика</title><link>https://t.me/ThreatHuntingFather/1589</link><description>🔍 PacketTriage - автоматический анализ сетевого трафика
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Threat Hunting Father 🦔</title><link>https://t.me/ThreatHuntingFather</link><description>All about Threat Hunting, detecting malicious activity</description><language>ru</language><lastBuildDate>Thu, 31 Dec 2026 16:03:27 +0000</lastBuildDate><item><title>🎄 2026.exe завершён, код выхода 0. Запущен 2027.exe, родительский процесс легитимный.</title><link>https://t.me/ThreatHuntingFather/1591</link><description>🎄 2026.exe завершён, код выхода 0. Запущен 2027.exe, родительский процесс легитимный.
+С Новым годом, охотники! Пусть алерты будут по делу, логи полными, а дежурства тихими.
+🦔 THF
+
+[Media: Фото]</description><pubDate>Thu, 31 Dec 2026 16:03:27 +0000</pubDate><guid isPermaLink="false">telegram_ThreatHuntingFather_1591</guid></item><item><title>🔍 PacketTriage - автоматический анализ сетевого трафика</title><link>https://t.me/ThreatHuntingFather/1589</link><description>🔍 PacketTriage - автоматический анализ сетевого трафика
 Бесплатная open-source утилита для диагностики сетевых проблем и расследования инцидентов ИБ. Скармливаете ей PCAP или PCAPNG, получаете результаты анализа с пояснениями, предполагаемыми причинами проблем, рекомендациями и готовыми фильтрами для проверки в Wireshark и построением визуальной карты воздействий и пакетов трафика.
 Более 330 сигнатур, из интересного:
 1. Выявление проблем с DNS, DHCP, TCP, TLS, потерями пакетов и задержками.

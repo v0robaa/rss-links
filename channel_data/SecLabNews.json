@@ -1,8 +1,15 @@
 {
   "channel": "SecLabNews",
-  "last_update": "2026-12-31T12:03:11.136960+00:00",
-  "messages_count": 1456,
+  "last_update": "2026-12-31T20:50:40.659496+00:00",
+  "messages_count": 1457,
   "messages": [
+    {
+      "id": "18589",
+      "title": "Message 18589",
+      "text": "\n\n[Media: Фото]",
+      "link": "https://t.me/SecLabNews/18589",
+      "pub_date": "2026-12-31T15:01:01+00:00"
+    },
     {
       "id": "18588",
       "title": "Message 18588",
