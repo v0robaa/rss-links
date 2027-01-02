@@ -1,8 +1,15 @@
 {
   "channel": "SecLabNews",
-  "last_update": "2027-01-02T11:14:52.788057+00:00",
-  "messages_count": 1458,
+  "last_update": "2027-01-02T19:17:04.550312+00:00",
+  "messages_count": 1459,
   "messages": [
+    {
+      "id": "18591",
+      "title": "Message 18591",
+      "text": "",
+      "link": "https://t.me/SecLabNews/18591",
+      "pub_date": "2027-01-02T19:17:04.475558+00:00"
+    },
     {
       "id": "18590",
       "title": "🤐Шифрование на месте, приватность под вопросом. Что обнаружили в коде WhatsApp",
